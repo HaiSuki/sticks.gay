@@ -1,13 +1,20 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="UTF-8" / />
     <title>sticks.gay</title>
 
     <link rel="stylesheet" href="css/index.css" />
   </head>
-
   <body>
+    <div class="kanyewest">
+      <img
+        src="assets/flashing_lights_kanye.png"
+        id="kwest"
+        alt="kanyewest"
+        style="height: 100%; width: 100%"
+      />
+    </div>
     <img
       src="https://media.discordapp.net/attachments/1284638067143213057/1451731681185894461/image.png?ex=69473dfc&is=6945ec7c&hm=8b17cb99d2ab48615d44f4083ecf738f0c16a0d13db187dc50b4c222a39e4b0d&=&format=webp&quality=lossless&width=1848&height=407"
       alt="welcome to"
@@ -29,4 +36,21 @@
       class="robpic"
     />
   </body>
+
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(document).keypress(function (event) {
+        if (event.which === 13) {
+          // 13 is the keycode for Enter
+          $(".kanyewest").fadeOut(500);
+        }
+      });
+
+      $("#kwest").click(function () {
+        $(".kanyewest").fadeOut(500);
+      });
+    });
+  </script>
+  <script src="js/script.js"></script>
 </html>
