@@ -10,4 +10,7 @@ body {
     background-size: cover;
     background-position: 10% 10%;
     background-clip: content-box;
+
+    min-width: 100vw;
+    min-height: 100vh;
 }
