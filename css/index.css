@@ -14,3 +14,15 @@ body {
     min-width: 100vw;
     min-height: 100vh;
 }
+
+.kanyewest {
+    min-width: 100vw;
+    min-height: 100vh;
+
+    background-color: black;
+
+    z-index: 100;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
