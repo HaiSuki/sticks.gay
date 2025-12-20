@@ -13,8 +13,8 @@ body {
 
   min-width: 100vw;
   min-height: 100vh;
-<<<<<<< HEAD
-  
+  cursor: url(http://www.rw-designer.com/cursor-extern.php?id=238526), auto;
+
 }
 
 
@@ -77,7 +77,6 @@ body {
   top: -320px;
   border-radius: 318px;
   transform: rotate(4.84deg);
-=======
 }
 
 .kanyewest {
@@ -90,5 +89,4 @@ body {
   position: absolute;
   top: 0;
   left: 0;
->>>>>>> 029ea2744a8f57d94493368131aa2b5eef09e17c
 }
