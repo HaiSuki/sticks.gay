@@ -1,28 +1,28 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-image: url("../assets/bg.webp");
-    background-repeat: repeat;
-    background-size: cover;
-    background-position: 10% 10%;
-    background-clip: content-box;
+  background-image: url("../assets/bg.webp");
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: 10% 10%;
+  background-clip: content-box;
 
-    min-width: 100vw;
-    min-height: 100vh;
+  min-width: 100vw;
+  min-height: 100vh;
 }
 
 .kanyewest {
-    min-width: 100vw;
-    min-height: 100vh;
+  min-width: 100vw;
+  min-height: 100vh;
 
-    background-color: black;
+  background-color: black;
 
-    z-index: 100;
-    position: absolute;
-    top: 0;
-    left: 0;
+  z-index: 100;
+  position: absolute;
+  top: 0;
+  left: 0;
 }

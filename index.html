@@ -1,34 +1,36 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
     <title>sticks.gay</title>
 
-    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/index.css" />
   </head>
-
   <body>
-
     <div class="kanyewest">
-        <img src="assets/flashing_lights_kanye.png" id="kwest" alt="kanyewest" style="height: 100%; width: 100%;">
+      <img
+        src="assets/flashing_lights_kanye.png"
+        id="kwest"
+        alt="kanyewest"
+        style="height: 100%; width: 100%"
+      />
     </div>
-    <h1>
-        hello
-    </h1>
+    <h1>hello</h1>
   </body>
 
   <script src="js/jquery-3.7.1.min.js"></script>
   <script>
-    $(document).ready(function() {
-        $(document).keypress(function(event) {
-            if (event.which === 13) { // 13 is the keycode for Enter
-                $(".kanyewest").fadeOut(500);
-            }
-        });
+    $(document).ready(function () {
+      $(document).keypress(function (event) {
+        if (event.which === 13) {
+          // 13 is the keycode for Enter
+          $(".kanyewest").fadeOut(500);
+        }
+      });
 
-        $("#kwest").click(function() {
-            $(".kanyewest").fadeOut(500);
-        });
+      $("#kwest").click(function () {
+        $(".kanyewest").fadeOut(500);
+      });
     });
   </script>
   <script src="js/script.js"></script>
