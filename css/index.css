@@ -13,6 +13,71 @@ body {
 
   min-width: 100vw;
   min-height: 100vh;
+<<<<<<< HEAD
+  
+}
+
+
+.kanyewest {
+  min-width: 100vw;
+  min-height: 100vh;
+
+  background-color: black;
+
+  z-index: 100;
+}
+
+.robbietext {
+  position: absolute;
+  width: 1091px;
+  height: 224px;
+  left: 101px;
+  top: 340px;
+
+  font-family: "Eles";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: -0.017em;
+
+  color: #ff0000;
+
+  border: 5px solid #3700ff;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.welcometo {
+  /* welcome to */
+
+  position: absolute;
+  width: 673px;
+  height: 148px;
+  left: 47px;
+  top: 29px;
+}
+
+.eddieswebsite {
+  /* eddies website */
+
+  position: absolute;
+  width: 459px;
+  height: 67px;
+  left: 332px;
+  top: 194px;
+}
+
+.robpic {
+  /* oblong of robbie */
+
+  position: absolute;
+  width: 1102.24px;
+  height: 2389.6px;
+  left: 260px;
+  top: -320px;
+  border-radius: 318px;
+  transform: rotate(4.84deg);
+=======
 }
 
 .kanyewest {
@@ -25,4 +90,5 @@ body {
   position: absolute;
   top: 0;
   left: 0;
+>>>>>>> 029ea2744a8f57d94493368131aa2b5eef09e17c
 }
