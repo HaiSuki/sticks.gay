@@ -1,16 +1,68 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 body {
-    background-image: url("../assets/bg.webp");
-    background-repeat: repeat;
-    background-size: cover;
-    background-position: 10% 10%;
-    background-clip: content-box;
+  background-image: url("../assets/bg.webp");
+  background-repeat: repeat;
+  background-size: cover;
+  background-position: 10% 10%;
+  background-clip: content-box;
 
-    min-width: 100vw;
-    min-height: 100vh;
+  min-width: 100vw;
+  min-height: 100vh;
+  
+}
+.robbietext {
+  position: absolute;
+  width: 1091px;
+  height: 224px;
+  left: 101px;
+  top: 340px;
+
+  font-family: "Eles";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 64px;
+  line-height: 70px;
+  letter-spacing: -0.017em;
+
+  color: #ff0000;
+
+  border: 5px solid #3700ff;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.welcometo {
+  /* welcome to */
+
+  position: absolute;
+  width: 673px;
+  height: 148px;
+  left: 47px;
+  top: 29px;
+}
+
+.eddieswebsite {
+  /* eddies website */
+
+  position: absolute;
+  width: 459px;
+  height: 67px;
+  left: 332px;
+  top: 194px;
+}
+
+.robpic {
+  /* oblong of robbie */
+
+  position: absolute;
+  width: 1102.24px;
+  height: 2389.6px;
+  left: 260px;
+  top: -320px;
+  border-radius: 318px;
+  transform: rotate(4.84deg);
 }
