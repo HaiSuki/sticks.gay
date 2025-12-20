@@ -10,7 +10,7 @@
   <body>
 
     <div class="kanyewest">
-        <img src="assets/flashing_lights_kanye.png" alt="kanyewest" style="height: 100%; width: 100%;">
+        <img src="assets/flashing_lights_kanye.png" id="kwest" alt="kanyewest" style="height: 100%; width: 100%;">
     </div>
     <h1>
         hello
@@ -22,11 +22,14 @@
     $(document).ready(function() {
         $(document).keypress(function(event) {
             if (event.which === 13) { // 13 is the keycode for Enter
-                $(".kanyewest").fadeOut(500, function() {
-                });
+                $(".kanyewest").fadeOut(500);
             }
         });
+
+        $("#kwest").click(function() {
+            $(".kanyewest").fadeOut(500);
+        });
     });
-    
   </script>
+  <script src="js/script.js"></script>
 </html>
