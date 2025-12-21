@@ -37,11 +37,27 @@
       alt="oblong of robbie"
       class="robpic"
     />
+
+    <audio id="meow" src="assets/meow.mp3" />
   </body>
+  
 
   <script src="js/jquery-3.7.1.min.js"></script>
+  <script src="js/confetti.min.js"></script>
   <script src="js/oneko.js"></script>
   <script>
+
+    document.addEventListener("click", (event) => {
+      confetti({
+        position: {
+          x: event.clientX,
+          y: event.clientY
+        }
+      })
+    });
+
+   
+
     $(document).ready(function () {
       $(document).keypress(function (event) {
         if (event.which === 13) {
@@ -49,6 +65,17 @@
           $("body").css("background-image", "url('../assets/sukibg.gif')");
           $(".kanyewest").fadeOut(500);
         }
+      });
+
+      $("#oneko").ready(function () {
+        console.log("Oneko is ready!");
+      });
+
+      $("#oneko").click(function () {
+        console.log("Meow!");
+        const meowAudio = document.getElementById("meow");
+        meowAudio.currentTime = 0; // Rewind to the start
+        meowAudio.play();
       });
 
       $("#kwest").click(function () {
