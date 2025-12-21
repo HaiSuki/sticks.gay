@@ -55,7 +55,6 @@
         }
       })
     });
-
    
 
     $(document).ready(function () {
@@ -65,10 +64,6 @@
           $("body").css("background-image", "url('../assets/sukibg.gif')");
           $(".kanyewest").fadeOut(500);
         }
-      });
-
-      $("#oneko").ready(function () {
-        console.log("Oneko is ready!");
       });
 
       $("#oneko").click(function () {
@@ -85,12 +80,15 @@
       });
 
       // blinkies from length 8
-      blinkies = Array.from({ length: 8 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png is a blinkie
-
+      blinkies = Array.from({ length: 11 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png/.gif is a blinkie
+      gifBlinkies = [9, 10, 11]
       blinkies.forEach((num) => {
+        // check if gif or png
+        const isGif = gifBlinkies.includes(num);
+
         $("#blinkies").append(
           `<div class="slide" style="display: ${num === 1 ? "block" : "none"};position: fixed; top: 85%; left: 0;z-index: 5;">
-            <img src="assets/blinkies/${num}.png" alt="blinkie${num}" style="height: 15vh; width: 100vw;" />
+            <img src="assets/blinkies/${num}.${isGif ? "gif" : "png"}" alt="blinkie${num}" style="height: 15vh; width: 100vw;" />
         </div>`,
         );
       });
