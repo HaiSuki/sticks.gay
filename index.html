@@ -6,7 +6,7 @@
 
     <link rel="stylesheet" href="css/index.css" />
   </head>
-  <body>
+  <body style="overflow: hidden;">
     <div class="kanyewest">
       <img
         src="assets/flashing_lights_kanye.png"
@@ -62,6 +62,8 @@
         if (event.which === 13) {
           // 13 is the keycode for Enter
           $("body").css("background-image", "url('../assets/sukibg.gif')");
+          $("body").css("overflow", "auto");
+
           $(".kanyewest").fadeOut(500);
         }
       });
@@ -75,6 +77,7 @@
 
       $("#kwest").click(function () {
         $("body").css("background-image", "url('../assets/sukibg.gif')");
+        $("body").css("overflow", "auto");
 
         $(".kanyewest").fadeOut(500);
       });
