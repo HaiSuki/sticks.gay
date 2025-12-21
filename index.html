@@ -41,6 +41,9 @@
     <audio id="meow" src="assets/meow.mp3"></audio>
 
     <iframe width="560" height="315" autoplay style="position: relative; left: 100px; top: 550px;" src="https://www.youtube.com/embed/e1OWVKtAp7s?si=VHm_ncGCE6OUfrJq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share" allowfullscreen></iframe>
+    <div id="refresh" style="position: relative; left: 100px; color: white; top: 600px; font-size: 16px; cursor: help;">
+      Click me to refresh!
+    </div>
   </body>
   
 
@@ -48,6 +51,11 @@
   <script src="js/confetti.min.js"></script>
   <script src="js/oneko.js"></script>
   <script>
+
+    videos = [
+      "e1OWVKtAp7s", // youtube id,
+      "_PRaywfa1LE"
+    ]
 
     document.addEventListener("click", (event) => {
       confetti({
@@ -60,6 +68,25 @@
    
 
     $(document).ready(function () {
+
+
+      playingVideo = ""
+
+      // select random video
+      const randomIndex = Math.floor(Math.random() * videos.length);
+      playingVideo = videos[randomIndex];
+
+      function changeVideo() {
+        const youtubeFrame = document.querySelector("iframe");
+        youtubeFrame.src = `https://www.youtube.com/embed/${playingVideo}?autoplay=1&mute=1&loop=1&playlist=${playingVideo}`;
+      }
+
+      changeVideo();
+
+      // scorll to top
+
+      document.body.scrollTop = 0; // For Safari
+      document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
       $(document).keypress(function (event) {
         if (event.which === 13) {
           // 13 is the keycode for Enter
@@ -68,6 +95,12 @@
 
           $(".kanyewest").fadeOut(500);
         }
+      });
+
+
+      $("#refresh").click(function () {
+        playingVideo = videos[Math.floor(Math.random() * videos.length)];
+        changeVideo();
       });
 
       $("#oneko").click(function () {
