@@ -96,32 +96,31 @@ body {
 .oppfont {
   /* if u an opp an WE SEE YOU WE WILL MESS U UP ONG JK LOVE AND PEACE */
 
-position: absolute;
-width: 910px;
-height: 692px;
-left: 530px;
-top: 932px;
+  position: absolute;
+  width: 910px;
+  height: 692px;
+  left: 530px;
+  top: 932px;
 
-font-family: 'Resource Han Rounded CN';
-font-style: normal;
-font-weight: 400;
-font-size: 96px;
-line-height: 139px;
-letter-spacing: -0.017em;
+  font-family: "Resource Han Rounded CN";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 96px;
+  line-height: 139px;
+  letter-spacing: -0.017em;
 
-color: #00E6DF;
+  color: #00e6df;
 
-text-shadow: 4px 4px 4px #FF19B6;
-
+  text-shadow: 4px 4px 4px #ff19b6;
 }
 
 .opppic {
-position: absolute;
-width: 506.14px;
-height: 900.61px;
-left: 26px;
-top: 581px;
+  position: absolute;
+  width: 506.14px;
+  height: 900.61px;
+  left: 26px;
+  top: 581px;
 
-background-image: url("assets/robeddie.gif");
-transform: rotate(-2.84deg);
+  background-image: url("assets/robeddie.gif");
+  transform: rotate(-2.84deg);
 }

@@ -6,7 +6,7 @@
 
     <link rel="stylesheet" href="css/index.css" />
   </head>
-  <body style="overflow: hidden;">
+  <body style="overflow: hidden">
     <div class="kanyewest">
       <img
         src="assets/flashing_lights_kanye.png"
@@ -40,31 +40,53 @@
 
     <audio id="meow" src="assets/meow.mp3"></audio>
 
-    <iframe width="560" height="315" autoplay style="position: relative; left: 100px; top: 550px;" src="https://www.youtube.com/embed/e1OWVKtAp7s?si=VHm_ncGCE6OUfrJq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share" allowfullscreen></iframe>
-    <div id="refresh" style="position: relative; left: 100px; color: white; top: 600px; font-size: 16px; cursor: help;">
+    <iframe
+      width="560"
+      height="315"
+      autoplay
+      style="position: relative; left: 100px; top: 550px"
+      src="https://www.youtube.com/embed/e1OWVKtAp7s?si=VHm_ncGCE6OUfrJq"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        web-share;
+      "
+      allowfullscreen
+    ></iframe>
+    <div
+      id="refresh"
+      style="
+        position: relative;
+        left: 100px;
+        color: white;
+        top: 600px;
+        font-size: 16px;
+        cursor: help;
+      "
+    >
       Click me to refresh!
     </div>
   </body>
-  
 
   <script src="js/jquery-3.7.1.min.js"></script>
   <script src="js/confetti.min.js"></script>
   <script src="js/oneko.js"></script>
 
-  
   <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@v0.182.0/build/three.module.js",
-      "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.182.0/examples/jsm/"
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@v0.182.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.182.0/examples/jsm/"
+      }
     }
-  }
-</script>
-  <script>
-   
   </script>
+  <script></script>
   <script>
-
     videos = [
       "e1OWVKtAp7s", // youtube id,
       "_PRaywfa1LE",
@@ -74,23 +96,20 @@
       "vrQWhFysPKY",
       "mco3UX9SqDA",
       "lwrJNXRpXYI",
-      "51GIxXFKbzk"
-    ]
+      "51GIxXFKbzk",
+    ];
 
     document.addEventListener("click", (event) => {
       confetti({
         position: {
           x: event.clientX,
-          y: event.clientY
-        }
-      })
+          y: event.clientY,
+        },
+      });
     });
-   
 
     $(document).ready(function () {
-
-
-      playingVideo = ""
+      playingVideo = "";
 
       // select random video
       const randomIndex = Math.floor(Math.random() * videos.length);
@@ -117,7 +136,6 @@
         }
       });
 
-
       $("#refresh").click(function () {
         playingVideo = videos[Math.floor(Math.random() * videos.length)];
         changeVideo();
@@ -139,7 +157,7 @@
 
       // blinkies from length 8
       blinkies = Array.from({ length: 11 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png/.gif is a blinkie
-      gifBlinkies = [9, 10, 11]
+      gifBlinkies = [9, 10, 11];
       blinkies.forEach((num) => {
         // check if gif or png
         const isGif = gifBlinkies.includes(num);

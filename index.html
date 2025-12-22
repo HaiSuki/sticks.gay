@@ -6,7 +6,7 @@
 
     <link rel="stylesheet" href="css/index.css" />
   </head>
-  <body style="overflow: hidden;">
+  <body style="overflow: hidden">
     <div class="kanyewest">
       <img
         src="assets/flashing_lights_kanye.png"
@@ -37,41 +37,61 @@
       alt="oblong of robbie"
       class="robpic"
     />
-    <h1 class="oppfont"> if u an opp an WE SEE YOU WE WILL MESS U UP ONG
-JK LOVE AND PEACE </h1>
-<img
-src="assets/robeddie.gif"
-alt="robbieandeddieswag"
-class="opppic"
-/>
+    <h1 class="oppfont">
+      if u an opp an WE SEE YOU WE WILL MESS U UP ONG JK LOVE AND PEACE
+    </h1>
+    <img src="assets/robeddie.gif" alt="robbieandeddieswag" class="opppic" />
 
     <audio id="meow" src="assets/meow.mp3"></audio>
 
-    <iframe width="560" height="315" autoplay style="position: relative; left: 100px; top: 550px;" src="https://www.youtube.com/embed/e1OWVKtAp7s?si=VHm_ncGCE6OUfrJq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; web-share" allowfullscreen></iframe>
-    <div id="refresh" style="position: relative; left: 100px; color: white; top: 600px; font-size: 16px; cursor: help;">
+    <iframe
+      width="560"
+      height="315"
+      autoplay
+      style="position: relative; left: 100px; top: 550px"
+      src="https://www.youtube.com/embed/e1OWVKtAp7s?si=VHm_ncGCE6OUfrJq"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        web-share;
+      "
+      allowfullscreen
+    ></iframe>
+    <div
+      id="refresh"
+      style="
+        position: relative;
+        left: 100px;
+        color: white;
+        top: 600px;
+        font-size: 16px;
+        cursor: help;
+      "
+    >
       Click me to refresh!
     </div>
   </body>
-  
 
   <script src="js/jquery-3.7.1.min.js"></script>
   <script src="js/confetti.min.js"></script>
   <script src="js/oneko.js"></script>
   <script src="js/window.js"></script>
 
-
-  
   <script type="importmap">
-  {
-    "imports": {
-      "three": "https://cdn.jsdelivr.net/npm/three@v0.182.0/build/three.module.js",
-      "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.182.0/examples/jsm/"
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@v0.182.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@v0.182.0/examples/jsm/"
+      }
     }
-  }
-</script>
-  
-  <script>
+  </script>
 
+  <script>
     videos = [
       "e1OWVKtAp7s", // youtube id,
       "_PRaywfa1LE",
@@ -81,24 +101,27 @@ class="opppic"
       "vrQWhFysPKY",
       "mco3UX9SqDA",
       "lwrJNXRpXYI",
-      "51GIxXFKbzk"
-    ]
+      "51GIxXFKbzk",
+    ];
 
-    document.addEventListener("click", (event) => {
-      confetti({
-        position: {
-          x: event.clientX,
-          y: event.clientY
-        }
-      })
-    }, {
-      passive: true,
-      capture: true
-    });
-   
+    document.addEventListener(
+      "click",
+      (event) => {
+        confetti({
+          position: {
+            x: event.clientX,
+            y: event.clientY,
+          },
+        });
+      },
+      {
+        passive: true,
+        capture: true,
+      },
+    );
 
     $(document).ready(function () {
-      playingVideo = ""
+      playingVideo = "";
 
       // select random video
       const randomIndex = Math.floor(Math.random() * videos.length);
@@ -124,7 +147,6 @@ class="opppic"
           $(".kanyewest").fadeOut(500);
         }
       });
-
 
       $("#refresh").click(function () {
         // ensure not getting same video
@@ -152,7 +174,7 @@ class="opppic"
 
       // blinkies from length 8
       blinkies = Array.from({ length: 11 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png/.gif is a blinkie
-      gifBlinkies = [9, 10, 11]
+      gifBlinkies = [9, 10, 11];
       blinkies.forEach((num) => {
         // check if gif or png
         const isGif = gifBlinkies.includes(num);
@@ -174,11 +196,14 @@ class="opppic"
       }, 2000);
 
       // random popup within 10-15 seconds
-      setInterval(() => {
-        // check if kanyewest is gone
-        if ($(".kanyewest").is(":visible")) return;
-        new PopupWindow();
-      }, Math.floor(Math.random() * 5000) + 10000);
+      setInterval(
+        () => {
+          // check if kanyewest is gone
+          if ($(".kanyewest").is(":visible")) return;
+          new PopupWindow();
+        },
+        Math.floor(Math.random() * 5000) + 10000,
+      );
       // }, 100);
     });
   </script>
