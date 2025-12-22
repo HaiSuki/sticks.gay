@@ -2,6 +2,22 @@ let ads = ["gay.png", "kanye-west.png", "kiss.png", "mail.png", "virus.png"];
 
 let openPopupAmount = 5;
 
+let allAds = [];
+
+$(document).ready(() => {
+    $("#custom-ad").click(() => {
+        // remove all ads
+        allAds.forEach((ad) => {
+            document.body.removeChild(ad);
+            openPopupAmount -= 1;
+
+            $("#custom-ad").css("top", "-50%");
+            $("#custom-ad").css("left", "50%");
+        });
+        allAds = [];
+    })
+});
+
 class PopupWindow {
   constructor() {
     this.adimage = ads[Math.floor(Math.random() * ads.length)];
@@ -10,6 +26,15 @@ class PopupWindow {
   }
 
   open() {
+    // if (allAds.length >= 5) {
+    let random = Math.random();
+    if (random < 0.2) {
+        // custom ad!
+        $("#custom-ad").css("top", "50%");
+        $("#custom-ad").css("left", "50%");
+        return
+       
+    }
     // get random position within 1/4th of the screen
     let x = Math.floor(Math.random() * window.innerWidth);
     let y = Math.floor(Math.random() * window.innerHeight);
@@ -54,6 +79,8 @@ class PopupWindow {
     closeButton.innerText = "CLose";
     closeButton.onclick = () => {
       document.body.removeChild(container);
+        openPopupAmount -= 1;
+        allAds = allAds.filter((ad) => ad !== container);
     };
     container.appendChild(closeButton);
     document.body.appendChild(container);
@@ -63,5 +90,6 @@ class PopupWindow {
     errorAudio.play();
 
     openPopupAmount += 1;
+    allAds.push(container);
   }
 }
