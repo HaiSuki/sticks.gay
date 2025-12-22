@@ -31,15 +31,29 @@ picFrame.src = "assets/pic-frame.png"
 
 document.body.appendChild(picFrame);
 
+// draw image to context (assets/evil.jpg)
+
+const loader = new THREE.TextureLoader();
+const texture = loader.load("assets/evil.jpg");
+
+
 const geometry = new THREE.BoxGeometry( 1, 1, 1 );
 // red
-const material = new THREE.MeshBasicMaterial( { color: 0xff0000 } );
+const material = [
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: texture } ),
+    
+]
 const cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
 
 camera.position.z = 2;
 
-const speed = 0.01;
+let speed = 0.01;
 
 
 
@@ -58,12 +72,6 @@ function animate() {
   cube.rotation.x += speed;
   cube.rotation.y += speed;
 
-
-  const time = Date.now() * 0.001;
-  const r = ( Math.sin( time ) * 0.5 + 0.5 ) * 255;
-  const g = ( Math.sin( time + 2 ) * 0.5 + 0.5 ) * 255;
-  const b = ( Math.sin( time + 4 ) * 0.5 + 0.5 ) * 255;
-  cube.material.color.setRGB( r / 255, g / 255, b / 255 );
 
 
   renderer.render( scene, camera );
