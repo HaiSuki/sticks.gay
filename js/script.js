@@ -36,17 +36,19 @@ document.body.appendChild(picFrame);
 const loader = new THREE.TextureLoader();
 const texture = loader.load("assets/evil.jpg");
 
+const evelyn = loader.load("assets/evelyn.webp");
+
 
 const geometry = new THREE.BoxGeometry( 1, 1, 1 );
 // red
 const material = [
     new THREE.MeshBasicMaterial( { map: texture } ),
     new THREE.MeshBasicMaterial( { map: texture } ),
+    new THREE.MeshBasicMaterial( { map: evelyn } ),
     new THREE.MeshBasicMaterial( { map: texture } ),
     new THREE.MeshBasicMaterial( { map: texture } ),
     new THREE.MeshBasicMaterial( { map: texture } ),
-    new THREE.MeshBasicMaterial( { map: texture } ),
-    
+
 ]
 const cube = new THREE.Mesh( geometry, material );
 scene.add( cube );
@@ -57,7 +59,6 @@ let speed = 0.01;
 
 
 
-// on cube click, set wireframe
 renderer.domElement.addEventListener("click", (event) => {
     cube.material.wireframe = !cube.material.wireframe;
 
@@ -71,8 +72,6 @@ renderer.domElement.addEventListener("click", (event) => {
 function animate() {
   cube.rotation.x += speed;
   cube.rotation.y += speed;
-
-
 
   renderer.render( scene, camera );
 }
