@@ -109,6 +109,7 @@ $(document).ready(function () {
       new PopupWindow();
     },
     Math.floor(Math.random() * 5000) + 10000,
+    // 100
+
   );
-  // }, 100);
 });
