@@ -88,8 +88,6 @@
    
 
     $(document).ready(function () {
-
-      
       playingVideo = ""
 
       // select random video
@@ -164,6 +162,13 @@
         currentIndex = (currentIndex + 1) % totalSlides;
         slides[currentIndex].style.display = "block";
       }, 2000);
+
+      // random popup within 10-15 seconds
+      setInterval(() => {
+        // check if kanyewest is gone
+        if ($(".kanyewest").is(":visible")) return;
+        new PopupWindow();
+      }, Math.floor(Math.random() * 5000) + 10000);
     });
   </script>
   <script type="module" src="js/script.js"></script>
