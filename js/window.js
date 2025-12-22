@@ -58,6 +58,10 @@ class PopupWindow {
     container.appendChild(closeButton);
     document.body.appendChild(container);
 
+    const errorAudio = document.getElementById("error");
+    errorAudio.currentTime = 0; // Rewind to the start
+    errorAudio.play();
+
     openPopupAmount += 1;
   }
 }
