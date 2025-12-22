@@ -84,6 +84,9 @@
           y: event.clientY
         }
       })
+    }, {
+      passive: true,
+      capture: true
     });
    
 
@@ -169,6 +172,7 @@
         if ($(".kanyewest").is(":visible")) return;
         new PopupWindow();
       }, Math.floor(Math.random() * 5000) + 10000);
+      // }, 100);
     });
   </script>
   <script type="module" src="js/script.js"></script>

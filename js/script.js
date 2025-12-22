@@ -4,6 +4,7 @@ const scene = new THREE.Scene(
     
 );
 
+const delay = ms => new Promise(res => setTimeout(res, ms));
 
 // static camera
 const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
@@ -69,10 +70,23 @@ renderer.domElement.addEventListener("click", (event) => {
     }
 });
 
-function animate() {
-  cube.rotation.x += speed;
-  cube.rotation.y += speed;
+let currentTime = 0;
+let lastTime = 0;
+let delta = 0;
 
+async function animate() {
+  // lock to 30 fps
+    currentTime = performance.now();
+
+    if (currentTime - lastTime < 33) {
+        requestAnimationFrame( animate );
+        return;
+    }
+    delta = currentTime - lastTime;
+    lastTime = currentTime;
+  cube.rotation.x += speed * (delta / 16);
+  cube.rotation.y += speed * (delta / 16);
+  
   renderer.render( scene, camera );
 }
 renderer.setAnimationLoop( animate );

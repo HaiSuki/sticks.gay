@@ -39,13 +39,26 @@ class PopupWindow {
         container.style.zIndex = "1000";
         container.style.padding = "1px";
         container.style.boxShadow = "0 0 10px rgba(0, 0, 0, 0.5)";
+        container.style.textAlign = "center";
+        container.style.display = "flex";
+        container.style.flexDirection = "column";
+        container.style.alignItems = "center";
+
         container.style.zIndex = 1000 + openPopupAmount;
+
 
         const adImg = document.createElement("img");
         adImg.src = "assets/ads/" + this.adimage;
         adImg.style.width = "200px";
         adImg.style.height = "200px";
         container.appendChild(adImg);
+
+        // click here button
+        const aRef = document.createElement("a");
+        aRef.href = "https://youtu.be/7tliV9bHe7s?si=3TuDwsvewcsBbaP1";
+        aRef.target = "_blank";
+        aRef.innerText = "Click Here!";
+        container.appendChild(aRef);
 
         const closeButton = document.createElement("button");
         closeButton.innerText = "CLose";
