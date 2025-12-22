@@ -39,8 +39,8 @@ class PopupWindow {
 
     const adImg = document.createElement("img");
     adImg.src = "assets/ads/" + this.adimage;
-    adImg.style.width = "200px";
-    adImg.style.height = "200px";
+    adImg.style.width = "300px";
+    adImg.style.height = "150px";
     container.appendChild(adImg);
 
     // click here button
