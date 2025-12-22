@@ -21,6 +21,7 @@ document.body.appendChild(renderer.domElement);
 renderer.domElement.style.position = "fixed";
 renderer.domElement.style.right = "20px";
 renderer.domElement.style.top = "20px";
+renderer.domElement.style.zIndex = "50";
 
 const picFrame = document.createElement("img");
 
@@ -30,6 +31,7 @@ picFrame.style.top = "20px";
 picFrame.style.width = "500px";
 picFrame.style.height = "500px";
 picFrame.style.pointerEvents = "none";
+picFrame.style.zIndex = "51";
 
 picFrame.src = "assets/pic-frame.png";
 
