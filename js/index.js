@@ -79,8 +79,8 @@ $(document).ready(function () {
   });
 
   // blinkies from length 8
-  blinkies = Array.from({ length: 11 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png/.gif is a blinkie
-  gifBlinkies = [9, 10, 11];
+  blinkies = Array.from({ length: 14 }, (_, i) => i + 1); // [1, 2, 3, ..., 8] + .png/.gif is a blinkie
+  gifBlinkies = [9, 10, 11, 12, 13, 14]; // these are gifs
   blinkies.forEach((num) => {
     // check if gif or png
     const isGif = gifBlinkies.includes(num);
