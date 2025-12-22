@@ -1,4 +1,4 @@
-let ads = ["gay.png", "kanye-west.png", "kiss.png", "mail.png", "virus.png"];
+let ads = ["gay.png", "kanye-west.png", "kiss.png", "mail.png", "virus.png", "love.png", "diva.png", "giftcard.png"];
 
 let openPopupAmount = 5;
 
