@@ -1,18 +1,32 @@
 
+let ads = [
+    "gay.png",
+    "kanye-west.png",
+    "kiss.png",
+    "mail.png",
+    "virus.png"
+]
+
 let openPopupAmount = 5;
 
 class PopupWindow {
-    constructor(title, description) {
-        this.title = title;
-        this.description = description;
+    constructor() {
+        this.adimage = ads[Math.floor(Math.random() * ads.length)];
+
+        this.open();
 
     }
 
     open() {
 
-        // get random position
-        const x = Math.floor(Math.random() * (window.innerWidth ));
-        const y = Math.floor(Math.random() * (window.innerHeight ));
+        // get random position within 1/4th of the screen
+        let x = Math.floor(Math.random() * (window.innerWidth  ));
+        let y = Math.floor(Math.random() * (window.innerHeight  ));
+
+        if (x < 100) x = 100;
+        if (y < 100) y = 100;
+        if (x > window.innerWidth - 100) x = window.innerWidth - 100;
+        if (y > window.innerHeight - 100) y = window.innerHeight - 100;
 
         const container = document.createElement("div");
         container.style.position = "fixed";
@@ -23,19 +37,18 @@ class PopupWindow {
         container.style.backgroundColor = "white";
         container.style.border = "2px solid blue";
         container.style.zIndex = "1000";
-        container.style.padding = "10px";
+        container.style.padding = "1px";
         container.style.boxShadow = "0 0 10px rgba(0, 0, 0, 0.5)";
         container.style.zIndex = 1000 + openPopupAmount;
 
-        const titleElem = document.createElement("h2");
-        titleElem.innerText = this.title;
-        container.appendChild(titleElem);
-        const descriptionElem = document.createElement("p");
-        descriptionElem.innerText = this.description;
-        container.appendChild(descriptionElem);
+        const adImg = document.createElement("img");
+        adImg.src = "assets/ads/" + this.adimage;
+        adImg.style.width = "200px";
+        adImg.style.height = "200px";
+        container.appendChild(adImg);
+
         const closeButton = document.createElement("button");
-        closeButton.innerText = "Close";
-        closeButton.style.marginTop = "10px";
+        closeButton.innerText = "CLose";
         closeButton.onclick = () => {
             document.body.removeChild(container);
             
@@ -45,7 +58,5 @@ class PopupWindow {
 
         openPopupAmount += 1;
     }
-
-    dra
 }
 
